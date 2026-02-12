@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FBF0B2;   
+    font-family: "Sarabun", sans-serif;
+}
+
+.container {
+    width: 1100px;
+    min-height: 650px;       
+    border-radius: 60px;
+    display: flex;
+    overflow: hidden;
+    background-color: #FFC7EA;
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.16);
+}
+
+.left {
+    flex: 1.05;
+    background-color: #FFFFFF;     
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 60px;
+    text-align: center;
+    color: #FD138D;
+}
+
+.left h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.left p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #FD6AA7;
+}
+
+.right {
+    flex: 1;
+    background-color: #FFDCEC;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 70px 95px;     
+}
+
+.right h2 {
+    width: 100%;               
+    text-align: center;        
+    font-size: 30px;         
+    font-weight: 700;         
+    margin-top: -10px;         
+    margin-bottom: 35px;      
+    color: #333;              
+}
+
+form {
+    width: 100%;
+    max-width: 470px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;             
+    margin: 0 auto;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;             
+    margin-bottom: 8px;    
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: 400;
+    color: #000000;
+    padding-left: 3px;    
+}
+
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"] {
+    height: 44px;          
+    padding: 0 20px;
+    border-radius: 50px;
+    border: 1px solid #E8C4F8;
+    background-color: #FFFFFF;
+    font-family: "Sarabun", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.06);
+    transition: 0.25s;
+}
+
+/* ปุ่มลงทะเบียนแบบ */
+input[type="submit"] {
+    margin-top: 24px;
+    height: 50px;
+    width: 100%;                
+    border-radius: 50px;         
+    border: none;
+    background-color: #FBF0B2;  
+    color: #000000;
+    font-family: "Sarabun", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);  
+    transition: background-color 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+input[type="submit"]:hover {
+    background-color: #F7E48C;   
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transform: translateY(-1px);
+}
+
+.login-link {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 16px;
+    color: #666;
+}
+
+.login-link a {
+    color: #ff4da6;     
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    color: #d63384;    
+    text-decoration: underline;
+}

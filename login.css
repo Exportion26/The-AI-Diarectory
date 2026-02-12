@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #BFECFF;        
+    font-family: "Sarabun", sans-serif;
+}
+
+.container {
+    width: 1100px;
+    height: 650px;
+    display: flex;
+    border-radius: 60px;
+    overflow: hidden;
+    background-color: #FFE2EC; 
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.16);
+}
+
+.left {
+    flex: 1.05;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 60px;
+    text-align: center;
+    color: #FD318D;
+}
+
+.left h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.left p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #FD6AA7;
+}
+
+.right {
+    flex: 1;
+    background-color: #FFDCEC;         
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 95px;
+}
+
+.right h2 {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 28px;
+    color: #333;
+    margin-top: 0;     
+    padding-top: 0;    
+}
+
+form {
+    width: 100%;
+    max-width: 470px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 auto;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: 400;
+    color: #333;
+    padding-left: 3px;
+}
+
+input[type="text"],
+input[type="password"] {
+    height: 46px;
+    padding: 0 22px;
+    border-radius: 50px;
+    border: 1px solid #E8C4F8;
+    background-color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 500;
+    outline: none;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.06);
+    transition: 0.25s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #CAEDFF;
+    box-shadow: 0 0 0 3px rgba(202, 237, 255, 0.6);
+}
+
+input[type="submit"] {
+    margin-top: 25px;
+    height: 50px;
+    border-radius: 60px;
+    border: none;
+    background-color: #CAEDFF;
+    color: #000000;
+    font-family: "Sarabun", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.14);
+    transition: 0.25s;
+}
+
+input[type="submit"]:hover {
+    background-color: #CAEDFF;
+    transform: translateY(-2px);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.register-link {
+    margin-top: 15px;
+    text-align: center;
+    font-size: px;
+    color: #555;
+}
+
+.register-link a {
+    margin-left: 4px;
+    color: #ff5fa2;      
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+    color: #ff3385;
+}
